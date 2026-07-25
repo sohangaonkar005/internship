@@ -1,0 +1,92 @@
+/* Page Background */
+body {
+  background-color: #f0f4f9;
+  font-family: Arial, sans-serif;
+}
+
+/* Filter Buttons Styling */
+.filter-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.filter-btn {
+  background-color: #0073e6;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  border-radius: 2px;
+}
+
+/* Light Active / Inactive States */
+.filter-btn:hover {
+  background-color: #005bb5;
+}
+
+.filter-btn.active {
+  background-color: #ffffff;
+  color: #0073e6;
+  border: 1px solid #0073e6;
+  font-weight: bold;
+}
+
+/* Image Card Styling */
+.img-box {
+  overflow: hidden;
+  cursor: pointer;
+  border-radius: 4px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.img-box img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.img-box:hover img {
+  transform: scale(1.03);
+}
+
+/* Hide Unselected Items */
+.gallery-item.hide {
+  display: none;
+}
+
+/* Lightbox Modal Overlay */
+.lightbox-modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.85);
+  justify-content: center;
+  align-items: center;
+}
+
+.lightbox-content {
+  max-width: 80%;
+  max-height: 80%;
+  border-radius: 4px;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.2);
+}
+
+.close-btn {
+  position: absolute;
+  top: 20px;
+  right: 35px;
+  color: #fff;
+  font-size: 40px;
+  font-weight: bold;
+  cursor: pointer;
+}

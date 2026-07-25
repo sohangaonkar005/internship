@@ -1,0 +1,118 @@
+*{
+
+margin:0;
+padding:0;
+box-sizing:border-box;
+
+}
+
+body{
+
+font-family:Arial, sans-serif;
+
+}
+
+.title{
+
+color:#1E88E5;
+
+font-size:45px;
+
+font-weight:bold;
+
+margin-bottom:40px;
+
+}
+
+/* MAP */
+
+.map{
+
+padding:70px 0;
+
+background:#eef3ff;
+
+}
+
+.map-box{
+
+overflow:hidden;
+
+border-radius:15px;
+
+box-shadow:0 5px 15px rgba(0,0,0,.15);
+
+}
+
+/* CONTACT */
+
+.contact{
+
+padding:70px 0;
+
+}
+
+.icon{
+
+font-size:40px;
+
+color:#1E88E5;
+
+margin-bottom:20px;
+
+}
+
+.contact h4{
+
+margin-bottom:15px;
+
+font-weight:bold;
+
+}
+
+.contact p{
+
+font-size:18px;
+
+}
+
+/* FORM */
+
+.form{
+
+padding:70px 0;
+
+background:#eef3ff;
+
+}
+
+.form-box{
+
+max-width:700px;
+
+margin:auto;
+
+padding:30px;
+
+border:none;
+
+box-shadow:0 5px 15px rgba(0,0,0,.15);
+
+}
+
+.form-control{
+
+height:50px;
+
+}
+
+textarea.form-control{
+
+height:120px;
+
+resize:none;
+
+}
+
+
+

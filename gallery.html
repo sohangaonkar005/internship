@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Filterable Image Gallery</title>
+  
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <section class="gallery-section py-5">
+    <div class="container">
+
+      <!-- Filter Buttons -->
+      <div class="filter-buttons text-center mb-4">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="active-led">Active LED</button>
+        <button class="filter-btn" data-filter="interactive">Interactive Displays</button>
+        <button class="filter-btn" data-filter="videowall">VideoWall</button>
+        <button class="filter-btn" data-filter="speakers">Speakers PA Systems</button>
+        <button class="filter-btn" data-filter="lfd">LFD Commercial Displays</button>
+        <button class="filter-btn" data-filter="kiosk">Digital Standee & KIOSK</button>
+      </div>
+
+      <!-- Gallery Grid -->
+      <div class="row g-4" id="gallery-grid">
+
+        <!-- Image Item 1 -->
+        <div class="col-md-4 gallery-item" data-category="active-led">
+          <div class="img-box">
+            <img src="https://picsum.photos/id/101/600/400" alt="Active LED" class="img-fluid">
+          </div>
+        </div>
+
+        <!-- Image Item 2 -->
+        <div class="col-md-4 gallery-item" data-category="videowall">
+          <div class="img-box">
+            <img src="https://picsum.photos/id/102/600/400" alt="VideoWall 1" class="img-fluid">
+          </div>
+        </div>
+
+        <!-- Image Item 3 -->
+        <div class="col-md-4 gallery-item" data-category="interactive">
+          <div class="img-box">
+            <img src="https://picsum.photos/id/103/600/400" alt="Interactive Display" class="img-fluid">
+          </div>
+        </div>
+
+        <!-- Image Item 4 -->
+        <div class="col-md-4 gallery-item" data-category="videowall">
+          <div class="img-box">
+            <img src="https://picsum.photos/id/104/600/400" alt="VideoWall 2" class="img-fluid">
+          </div>
+        </div>
+
+        <!-- Image Item 5 -->
+        <div class="col-md-4 gallery-item" data-category="speakers">
+          <div class="img-box">
+            <img src="https://picsum.photos/id/106/600/400" alt="Speaker" class="img-fluid">
+          </div>
+        </div>
+
+        <!-- Image Item 6 -->
+        <div class="col-md-4 gallery-item" data-category="kiosk">
+          <div class="img-box">
+            <img src="https://picsum.photos/id/108/600/400" alt="Kiosk" class="img-fluid">
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox Modal (For Image View) -->
+  <div class="lightbox-modal" id="lightbox">
+    <span class="close-btn">&times;</span>
+    <img class="lightbox-content" id="lightbox-img" alt="Zoomed view">
+  </div>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
